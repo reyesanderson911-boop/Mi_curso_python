@@ -1,2 +1,2 @@
 # Mi_curso_python
-diversos codigos de curso
+ codigos y laboratorios con IA
